@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>恋爱人格鉴定 · 你是怎么爱一个人的</title>
+<meta name="description" content="14 个关于暧昧、聊天、吃醋和吵架的选择，生成属于你的恋爱人格。">
+<meta name="theme-color" content="#F8F3EE">
+<meta property="og:title" content="恋爱人格鉴定 · 你是怎么爱一个人的">
+<meta property="og:description" content="14 个关于暧昧、聊天、吃醋和吵架的选择，生成属于你的恋爱人格。">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+<main class="app" id="app"></main>
+
+<div class="toast" id="toast"></div>
+
+<div class="card-modal" id="cardModal">
+  <div class="cm-panel">
+    <img class="cm-img" id="cardImg" alt="恋爱人格卡" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+    <div class="cm-bar">
+      <button class="btn" id="cmSave"><span>保存到本地</span></button>
+      <button class="cm-close" id="cmClose"><span>关闭</span></button>
+    </div>
+    <p class="cm-tip">手机上长按卡片即可保存到相册</p>
+  </div>
+</div>
+
+<canvas id="cardCanvas"></canvas>
+
+<noscript>
+  <p style="padding:40px 24px;text-align:center;font-family:sans-serif;">这个测试需要开启 JavaScript 才能运行，请在浏览器设置中允许后刷新页面。</p>
+</noscript>
+
+<script src="./assets/js/data.js"></script>
+<script src="./assets/js/app.js"></script>
+</body>
+</html>
